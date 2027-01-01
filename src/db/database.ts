@@ -140,7 +140,7 @@ export async function exportBackupPayload(
 
 export function getBackupFilename(): string {
   const compactDate = formatDateKey().replaceAll('-', '');
-  return `uc-care-backup-${compactDate}.json`;
+  return `bloop-backup-${compactDate}.json`;
 }
 
 function isObject(value: unknown): value is Record<string, unknown> {

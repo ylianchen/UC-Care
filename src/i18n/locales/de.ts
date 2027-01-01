@@ -3,7 +3,7 @@ import type { TranslationBundle } from '../types.ts';
 export const deBundle: TranslationBundle = {
   locale: 'de',
   intlLocale: 'de-DE',
-  docTitle: 'UC-Care · Colitis-ulcerosa-Tagebuch',
+  docTitle: 'Bloop · Colitis-ulcerosa-Tagebuch',
   langMenuAria: 'Sprache wählen',
   tabs: {
     log: 'Log',
@@ -293,7 +293,7 @@ export const deBundle: TranslationBundle = {
     days14: '14 Tage',
     days30: '30 Tage',
     days90: '90 Tage',
-    sheetTitle: 'UC-Care Arztbericht-Zusammenfassung',
+    sheetTitle: 'Bloop Arztbericht-Zusammenfassung',
     sheetRange: (start, end, days, recorded) =>
       `Zeitraum: ${start} bis ${end} (${days} Tage, ${recorded} erfasst)`,
     printBtn: 'Drucken / PDF',
@@ -314,7 +314,7 @@ export const deBundle: TranslationBundle = {
     medsChangesTitle: 'Medikation & Therapieereignisse',
     noMedsInRange: 'Keine Medikamenteneinträge im Zeitraum',
     printDisclaimer:
-      'Hinweis: Automatisch aus lokalen UC-Care-Einträgen erstellt – nur zur persönlichen Dokumentation und Arztbesprechung, keine medizinische Diagnose.',
+      'Hinweis: Automatisch aus lokalen Bloop-Einträgen erstellt – nur zur persönlichen Dokumentation und Arztbesprechung, keine medizinische Diagnose.',
     themeTitle: 'Design & Nachtkomfort',
     themeHint: 'Der Dunkelmodus schont die Augen bei nächtlichen Einträgen',
     themeAria: 'Farbschema',
@@ -348,7 +348,7 @@ export const deBundle: TranslationBundle = {
     clearConfirmBtn: 'Löschen',
     clearedToast: 'Alle lokalen Daten gelöscht',
     disclaimer:
-      'Hinweis: UC-Care dient ausschließlich der persönlichen Verlaufsdokumentation bei Colitis ulcerosa und ersetzt keine ärztliche Diagnose oder Therapie. Bei hohem Fieber, starken Schmerzen oder starken Blutungen bitte umgehend ärztliche Hilfe aufsuchen.',
+      'Hinweis: Bloop dient ausschließlich der persönlichen Verlaufsdokumentation bei Colitis ulcerosa und ersetzt keine ärztliche Diagnose oder Therapie. Bei hohem Fieber, starken Schmerzen oder starken Blutungen bitte umgehend ärztliche Hilfe aufsuchen.',
     importDialogHeadline: 'JSON-Backup importieren',
     importExportedAt: 'Exportiert am: ',
     importBowelCount: (n) => `Stuhlgänge: ${n}`,

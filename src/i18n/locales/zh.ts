@@ -3,7 +3,7 @@ import type { TranslationBundle } from '../types.ts';
 export const zhBundle: TranslationBundle = {
   locale: 'zh',
   intlLocale: 'zh-CN',
-  docTitle: 'UC-Care · 溃疡性结肠炎健康记录',
+  docTitle: 'Bloop · 溃疡性结肠炎健康记录',
   langMenuAria: '切换语言',
   tabs: {
     log: '打卡',
@@ -288,7 +288,7 @@ export const zhBundle: TranslationBundle = {
     days14: '近 14 天',
     days30: '近 30 天',
     days90: '近 90 天',
-    sheetTitle: 'UC-Care 溃疡性结肠炎复诊摘要',
+    sheetTitle: 'Bloop 溃疡性结肠炎复诊摘要',
     sheetRange: (start, end, days, recorded) =>
       `统计周期：${start} 至 ${end}（共 ${days} 天，已记录 ${recorded} 天）`,
     printBtn: '打印 / 导出 PDF',
@@ -309,7 +309,7 @@ export const zhBundle: TranslationBundle = {
     medsChangesTitle: '周期内用药与治疗节点',
     noMedsInRange: '周期内暂无用药打卡记录',
     printDisclaimer:
-      '免责声明：本摘要由 UC-Care 本地记录自动汇总，仅用于个人健康追踪与门诊沟通参考，不构成医疗诊断。',
+      '免责声明：本摘要由 Bloop 本地记录自动汇总，仅用于个人健康追踪与门诊沟通参考，不构成医疗诊断。',
     themeTitle: '外观与夜间起夜护眼',
     themeHint: '深色模式可减轻深夜起夜打卡时的屏幕刺眼',
     themeAria: '主题模式',
@@ -343,7 +343,7 @@ export const zhBundle: TranslationBundle = {
     clearConfirmBtn: '确认清空',
     clearedToast: '已清空本地所有记录',
     disclaimer:
-      '声明：UC-Care 仅用于个人溃疡性结肠炎日常症状记录、饮食排查与复诊沟通辅助，不提供任何医疗诊断或处方建议。若出现持续高热、剧烈腹痛或大量便血，请立即就医。',
+      '声明：Bloop 仅用于个人溃疡性结肠炎日常症状记录、饮食排查与复诊沟通辅助，不提供任何医疗诊断或处方建议。若出现持续高热、剧烈腹痛或大量便血，请立即就医。',
     importDialogHeadline: '确认导入 JSON 备份',
     importExportedAt: '备份导出时间：',
     importBowelCount: (n) => `排便记录：${n} 条`,

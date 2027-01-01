@@ -3,7 +3,7 @@ import type { TranslationBundle } from '../types.ts';
 export const enBundle: TranslationBundle = {
   locale: 'en',
   intlLocale: 'en-US',
-  docTitle: 'UC-Care · Ulcerative Colitis Tracker',
+  docTitle: 'Bloop · Ulcerative Colitis Tracker',
   langMenuAria: 'Select language',
   tabs: {
     log: 'Log',
@@ -293,7 +293,7 @@ export const enBundle: TranslationBundle = {
     days14: '14 Days',
     days30: '30 Days',
     days90: '90 Days',
-    sheetTitle: 'UC-Care Clinical Visit Summary',
+    sheetTitle: 'Bloop Clinical Visit Summary',
     sheetRange: (start, end, days, recorded) =>
       `Period: ${start} to ${end} (${days} days, ${recorded} logged)`,
     printBtn: 'Print / PDF',
@@ -314,7 +314,7 @@ export const enBundle: TranslationBundle = {
     medsChangesTitle: 'Medications & Clinical Events',
     noMedsInRange: 'No medication logs in this period',
     printDisclaimer:
-      'Disclaimer: Automatically compiled from local UC-Care logs for personal tracking and clinic communication only. Not a medical diagnosis.',
+      'Disclaimer: Automatically compiled from local Bloop logs for personal tracking and clinic communication only. Not a medical diagnosis.',
     themeTitle: 'Appearance & Night Comfort',
     themeHint: 'Dark mode reduces glare during nighttime bathroom visits',
     themeAria: 'Theme mode',
@@ -348,7 +348,7 @@ export const enBundle: TranslationBundle = {
     clearConfirmBtn: 'Clear All',
     clearedToast: 'All local records cleared',
     disclaimer:
-      'Disclaimer: UC-Care is designed solely for personal Ulcerative Colitis symptom tracking and clinic communication. It does not provide medical diagnosis or treatment advice. Seek urgent medical care for high fever, severe abdominal pain, or heavy bleeding.',
+      'Disclaimer: Bloop is designed solely for personal Ulcerative Colitis symptom tracking and clinic communication. It does not provide medical diagnosis or treatment advice. Seek urgent medical care for high fever, severe abdominal pain, or heavy bleeding.',
     importDialogHeadline: 'Confirm JSON Import',
     importExportedAt: 'Exported at: ',
     importBowelCount: (n) => `Bowel logs: ${n}`,

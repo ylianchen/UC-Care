@@ -43,10 +43,16 @@ export default defineConfig(({ mode }) => {
       react(),
       VitePWA({
         registerType: 'autoUpdate',
-        includeAssets: ['favicon.svg', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png'],
+        includeAssets: [
+          'favicon.png',
+          'apple-touch-icon.png',
+          'pwa-192x192.png',
+          'pwa-512x512.png',
+          'pwa-maskable-512x512.png',
+        ],
         manifest: {
-          name: 'UC-Care · Ulcerative Colitis Tracker',
-          short_name: 'UC-Care',
+          name: 'Bloop · Ulcerative Colitis Tracker',
+          short_name: 'Bloop',
           description: 'Minimalist local-first PWA for Ulcerative Colitis tracking & clinic visits',
           theme_color: '#FBFDFC',
           background_color: '#FBFDFC',
@@ -69,16 +75,10 @@ export default defineConfig(({ mode }) => {
               purpose: 'any',
             },
             {
-              src: 'pwa-512x512.png',
+              src: 'pwa-maskable-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'maskable',
-            },
-            {
-              src: 'favicon.svg',
-              sizes: 'any',
-              type: 'image/svg+xml',
-              purpose: 'any',
             },
           ],
         },

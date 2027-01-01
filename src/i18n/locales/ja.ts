@@ -3,7 +3,7 @@ import type { TranslationBundle } from '../types.ts';
 export const jaBundle: TranslationBundle = {
   locale: 'ja',
   intlLocale: 'ja-JP',
-  docTitle: 'UC-Care · 潰瘍性大腸炎ログ',
+  docTitle: 'Bloop · 潰瘍性大腸炎ログ',
   langMenuAria: '言語を選択',
   tabs: {
     log: '記録',
@@ -293,7 +293,7 @@ export const jaBundle: TranslationBundle = {
     days14: '14日間',
     days30: '30日間',
     days90: '90日間',
-    sheetTitle: 'UC-Care 潰瘍性大腸炎 受診サマリー',
+    sheetTitle: 'Bloop 潰瘍性大腸炎 受診サマリー',
     sheetRange: (start, end, days, recorded) =>
       `期間：${start} 〜 ${end}（${days}日間中 ${recorded}日記録）`,
     printBtn: '印刷 / PDF',
@@ -346,7 +346,7 @@ export const jaBundle: TranslationBundle = {
     clearConfirmBtn: '削除する',
     clearedToast: 'すべてのローカル記録を削除しました',
     disclaimer:
-      '注意：UC-Careは潰瘍性大腸炎の日々の記録と受診相談の補助を目的としており、医学的診断や処方を行うものではありません。高熱・激しい腹痛・大量の血便がある場合は速やかに受診してください。',
+      '注意：Bloopは潰瘍性大腸炎の日々の記録と受診相談の補助を目的としており、医学的診断や処方を行うものではありません。高熱・激しい腹痛・大量の血便がある場合は速やかに受診してください。',
     importDialogHeadline: 'JSONバックアップの読み込み',
     importExportedAt: '出力日時：',
     importBowelCount: (n) => `排便記録：${n} 件`,

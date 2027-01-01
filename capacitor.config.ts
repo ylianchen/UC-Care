@@ -2,7 +2,7 @@ import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
   appId: 'dev.uccare.app',
-  appName: 'UC-Care',
+  appName: 'Bloop',
   webDir: 'dist',
   android: {
     backgroundColor: '#FAFDFB',

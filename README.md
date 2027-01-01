@@ -1,4 +1,4 @@
-# UC-Care · Ulcerative Colitis Tracker
+# Bloop · Ulcerative Colitis Tracker
 
 A minimalist, **100% local-first** Ulcerative Colitis health tracker built for **5-second bathroom check-ins**, real-time **SCCAI** scoring, and clean A4 clinic summaries — with **zero accounts, zero servers, and zero tracking**.
 
@@ -25,7 +25,7 @@ All records are stored **100% locally on your device** in IndexedDB (`Dexie`). T
 ## Installation
 
 ### Android (Offline APK via Capacitor)
-1. Download the latest `UC-Care-v*.apk` from [Releases](https://github.com/ylianchen/UC-Care/releases/latest).
+1. Download the latest `Bloop-v*.apk` from [Releases](https://github.com/ylianchen/UC-Care/releases/latest).
 2. Install the APK on Android 8.0+ (allow installing from your browser/file manager when prompted).
 3. Works 100% offline with zero Chrome dependency and transparent edge-to-edge system bars.
 
@@ -79,7 +79,7 @@ For GitHub Actions automated releases, configure these repository secrets:
 
 ## Medical Disclaimer
 
-UC-Care is designed solely for personal Ulcerative Colitis symptom tracking and clinic communication. It does **not** provide medical diagnosis or treatment advice. Seek urgent medical care for high fever, severe abdominal pain, or heavy bleeding.
+Bloop is designed solely for personal Ulcerative Colitis symptom tracking and clinic communication. It does **not** provide medical diagnosis or treatment advice. Seek urgent medical care for high fever, severe abdominal pain, or heavy bleeding.
 
 ## License
 
