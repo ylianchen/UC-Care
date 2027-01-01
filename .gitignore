@@ -1,0 +1,49 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# wrangler / cloudflare files
+.wrangler
+.cloudflare
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
+
+# Android build outputs & signing secrets (never commit keystores!)
+.signing
+*.jks
+*.keystore
+*.p12
+*.pepk
+release/
+android/local.properties
+android/.gradle
+android/build
+android/app/build
+android/app/release
+
+# Nested git clone directory
+UC-Care/
+

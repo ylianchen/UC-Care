@@ -1,0 +1,42 @@
+{
+  "name": "uc-care",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "build:android": "tsc -b && vite build --mode android",
+    "cap:sync": "npm run build:android && npx cap sync android",
+    "test": "vitest run",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "deploy": "cf deploy"
+  },
+  "dependencies": {
+    "@capacitor/android": "9.2.1",
+    "@capacitor/core": "9.2.1",
+    "@capacitor/status-bar": "9.0.4",
+    "@mdui/icons": "^1.0.4",
+    "dexie": "^4.4.7",
+    "dexie-react-hooks": "^4.4.0",
+    "mdui": "^2.1.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "9.2.1",
+    "@cloudflare/vite-plugin": "^2.0.0-rc.0",
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "cf": "^1.0.0-rc.6",
+    "oxlint": "^1.90.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.3.6",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.1"
+  }
+}

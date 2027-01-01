@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="UC-Care is a minimalist, 100% local-first Ulcerative Colitis tracker designed for 5-second logging, real-time SCCAI scoring, and doctor-ready clinic summaries."
+    />
+    <title>UC-Care · Ulcerative Colitis Tracker</title>
+    <style>
+      :root {
+        --bg: #fafdfb;
+        --surface: #eff5f2;
+        --surface-card: #ffffff;
+        --text: #161d1b;
+        --text-muted: #4b5c57;
+        --primary: #2a6b62;
+        --primary-hover: #215750;
+        --primary-container: #b7efe5;
+        --on-primary-container: #00201c;
+        --border: rgba(42, 107, 98, 0.14);
+        --shadow: 0 12px 32px rgba(15, 35, 32, 0.08);
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #191c1b;
+          --surface: #212624;
+          --surface-card: #242a28;
+          --text: #e1e6e4;
+          --text-muted: #a4b5af;
+          --primary: #7cd5c7;
+          --primary-hover: #96e0d4;
+          --primary-container: #0c5048;
+          --on-primary-container: #b7efe5;
+          --border: rgba(183, 239, 229, 0.14);
+          --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'PingFang SC', sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .container {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 40px 20px 64px;
+      }
+
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 48px;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        text-decoration: none;
+        color: var(--text);
+        font-weight: 800;
+        font-size: 1.15rem;
+        letter-spacing: -0.02em;
+      }
+
+      .brand-badge {
+        width: 40px;
+        height: 40px;
+        border-radius: 14px;
+        background: #2a6b62;
+        display: grid;
+        place-items: center;
+        box-shadow: 0 4px 12px rgba(42, 107, 98, 0.25);
+      }
+
+      .lang-badges {
+        display: inline-flex;
+        gap: 6px;
+        flex-wrap: wrap;
+      }
+
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        padding: 4px 10px;
+        border-radius: 999px;
+        background: var(--surface);
+        color: var(--text-muted);
+        font-size: 0.78rem;
+        font-weight: 600;
+      }
+
+      .hero {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 32px;
+        padding: 44px 32px;
+        text-align: center;
+        box-shadow: var(--shadow);
+      }
+
+      .hero-eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 6px 14px;
+        border-radius: 999px;
+        background: var(--primary-container);
+        color: var(--on-primary-container);
+        font-size: 0.82rem;
+        font-weight: 700;
+        margin-bottom: 20px;
+      }
+
+      h1 {
+        margin: 0 auto 16px;
+        max-width: 680px;
+        font-size: clamp(2rem, 4.5vw, 3rem);
+        line-height: 1.15;
+        letter-spacing: -0.03em;
+      }
+
+      .subtitle {
+        margin: 0 auto 30px;
+        max-width: 600px;
+        font-size: 1.05rem;
+        color: var(--text-muted);
+      }
+
+      .cta-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        justify-content: center;
+        margin-bottom: 18px;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        min-height: 50px;
+        padding: 0 24px;
+        border-radius: 999px;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 0.96rem;
+        transition: transform 160ms ease, background 160ms ease;
+      }
+
+      .btn:hover {
+        transform: translateY(-1px);
+      }
+
+      .btn-primary {
+        background: #2a6b62;
+        color: #ffffff;
+        box-shadow: 0 8px 20px rgba(42, 107, 98, 0.28);
+      }
+
+      .btn-primary:hover {
+        background: #215750;
+      }
+
+      .btn-secondary {
+        background: var(--surface-card);
+        color: var(--text);
+        border: 1px solid var(--border);
+      }
+
+      .btn-ghost {
+        color: var(--text-muted);
+        border: 1px solid var(--border);
+        background: transparent;
+      }
+
+      .meta-note {
+        font-size: 0.84rem;
+        color: var(--text-muted);
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+        gap: 16px;
+        margin-top: 28px;
+      }
+
+      .card {
+        background: var(--surface-card);
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        padding: 22px;
+      }
+
+      .card h3 {
+        margin: 0 0 8px;
+        font-size: 1.02rem;
+      }
+
+      .card p {
+        margin: 0;
+        font-size: 0.92rem;
+        color: var(--text-muted);
+      }
+
+      section.install {
+        margin-top: 28px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 16px;
+      }
+
+      .install h2 {
+        margin: 0 0 12px;
+        font-size: 1.1rem;
+      }
+
+      .install ol {
+        margin: 0;
+        padding-left: 20px;
+        color: var(--text-muted);
+        font-size: 0.92rem;
+      }
+
+      .install li + li {
+        margin-top: 8px;
+      }
+
+      footer {
+        margin-top: 36px;
+        padding-top: 20px;
+        border-top: 1px solid var(--border);
+        font-size: 0.84rem;
+        color: var(--text-muted);
+        text-align: center;
+      }
+
+      footer a {
+        color: var(--primary);
+        text-decoration: none;
+      }
+
+      @media (max-width: 600px) {
+        .hero {
+          padding: 32px 20px;
+          border-radius: 24px;
+        }
+        .btn {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <a class="brand" href="https://github.com/ylianchen/UC-Care">
+          <span class="brand-badge" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="10" fill="rgba(255,255,255,0.16)" />
+              <rect x="10.2" y="6.2" width="3.6" height="11.6" rx="0.8" fill="#ffffff" />
+              <rect x="6.2" y="10.2" width="11.6" height="3.6" rx="0.8" fill="#ffffff" />
+            </svg>
+          </span>
+          <span>UC-Care</span>
+        </a>
+        <div class="lang-badges" aria-label="Supported languages">
+          <span class="pill">EN</span>
+          <span class="pill">中文</span>
+          <span class="pill">日本語</span>
+          <span class="pill">DE</span>
+        </div>
+      </header>
+
+      <main>
+        <div class="hero">
+          <div class="hero-eyebrow">100% Local-First · Open Source · No Account</div>
+          <h1>A calm, 5-second Ulcerative Colitis tracker</h1>
+          <p class="subtitle">
+            Built for quick bathroom check-ins without bloated menus. Track Bristol stool scale,
+            bleeding, urgency, meals, medications, real-time SCCAI scores, and print A4 summaries
+            for your gastroenterologist — entirely on your device.
+          </p>
+
+          <div class="cta-group">
+            <a
+              class="btn btn-primary"
+              href="https://github.com/ylianchen/UC-Care/releases/latest"
+            >
+              Download Android APK
+            </a>
+            <a
+              class="btn btn-secondary"
+              href="https://app.uc-care.workers.dev/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Open Web App (iOS &amp; Desktop)
+            </a>
+            <a
+              class="btn btn-ghost"
+              href="https://github.com/ylianchen/UC-Care"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Source on GitHub
+            </a>
+          </div>
+
+          <div class="meta-note">
+            Offline-ready standalone APK for Android 8.0+ · Zero servers, zero ads, zero tracking.
+          </div>
+        </div>
+
+        <div class="grid">
+          <article class="card">
+            <h3>5-Second Quick Log</h3>
+            <p>
+              One-thumb Bristol 1–7 picker, bleeding, mucus, urgency, and automatic nocturnal
+              detection for night visits.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Real-Time SCCAI &amp; Trends</h3>
+            <p>
+              Live daily SCCAI score, 7/30/90-day charts, plus clinical anchors for calprotectin,
+              CRP, med changes, and endoscopy.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Doctor-Ready A4 PDF</h3>
+            <p>
+              Generate a clean single-page clinic report covering stool frequency, bleeding days,
+              latest labs, and medications.
+            </p>
+          </article>
+          <article class="card">
+            <h3>100% Private Storage</h3>
+            <p>
+              All records live inside your device's IndexedDB. Export and import JSON backups
+              anytime — nothing ever leaves your phone.
+            </p>
+          </article>
+        </div>
+
+        <section class="install">
+          <div class="card">
+            <h2>Install on Android (APK)</h2>
+            <ol>
+              <li>
+                Tap <strong>Download Android APK</strong> above to open the latest GitHub Release
+                and download <code>UC-Care-v1.0.0.apk</code>.
+              </li>
+              <li>
+                Open the downloaded file and allow your browser/file manager to install unknown
+                apps if prompted.
+              </li>
+              <li>
+                UC-Care requests <strong>no sensitive permissions</strong> and runs fully offline
+                with no Chrome dependency.
+              </li>
+            </ol>
+          </div>
+          <div class="card">
+            <h2>Install on iPhone / iPad (PWA)</h2>
+            <ol>
+              <li>
+                Open <a href="https://app.uc-care.workers.dev/">app.uc-care.workers.dev</a> in
+                <strong>Safari</strong>.
+              </li>
+              <li>
+                Tap the <strong>Share</strong> button, scroll down, and select
+                <strong>Add to Home Screen</strong>.
+              </li>
+              <li>
+                Moving from web to APK? Use <strong>Report → Export JSON</strong> and import it
+                into the new app.
+              </li>
+            </ol>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <p>
+          <strong>Medical Disclaimer:</strong> UC-Care is intended solely for personal Ulcerative
+          Colitis symptom tracking and clinic communication. It does not provide medical diagnosis
+          or treatment advice. Seek urgent medical care for high fever, severe abdominal pain, or
+          heavy bleeding.
+        </p>
+        <p>
+          Licensed under MIT ·
+          <a href="https://github.com/ylianchen/UC-Care">GitHub Repository</a> ·
+          <a href="https://github.com/ylianchen/UC-Care/releases">Releases</a>
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
